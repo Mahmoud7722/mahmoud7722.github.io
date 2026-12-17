@@ -17,13 +17,18 @@ YOLO26m trained at 1024×1024 on DsPCBSD+ (9 defect classes), exported to ONNX f
 - **Live demo:** https://pcb-defect-detection-75vdp7659hfhgsagudra5a.streamlit.app/
 - **Code:** https://github.com/Mahmoud7722/pcb-defect-detection
 
+### Skin Lesion Segmentation
+PyTorch comparison of U-Net vs MAnet (attention) and Dice+BCE vs Focal Tversky loss (Abraham & Khan, ISBI 2019) on ISIC 2018. Best overlap: Dice 0.897 / IoU 0.830; Focal Tversky raised recall to 0.933.
+- **Code:** https://github.com/Mahmoud7722/skin-lesion-segmentation
+- **Kaggle:** https://www.kaggle.com/code/mahmoudelkholy72/skin-lesion-segmentation-unet-attention
+
 ### Skin Lesion Classification (HAM10000)
 Comparative study of ResNet50, ConvNeXtTiny, EfficientNetB0, and EfficientNetV2S with zero-leakage lesion-level splitting, class weighting, bootstrap validation, and error analysis. Best: ResNet50, Macro AUC 0.9542, melanoma recall 64.4%.
 - **Code:** https://github.com/Mahmoud7722/-ham10000-skin-lesion-classification
 
 ## Skills
 
-Python · TensorFlow/Keras · YOLO (Ultralytics) · ONNX Runtime · OpenCV · scikit-learn · Streamlit · Git/GitHub
+Python · PyTorch · TensorFlow/Keras · YOLO (Ultralytics) · ONNX Runtime · OpenCV · scikit-learn · Streamlit · Git/GitHub
 
 ## Focus
 
